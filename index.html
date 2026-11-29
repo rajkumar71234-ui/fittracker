@@ -1234,7 +1234,7 @@ function viewAuth() {
   return `<div class="auth">
     <img class="logo" src="icons/logo.png" alt="">
     <h1>Minimal Health Tracker</h1>
-    <p class="sub">Your weight-loss tracker · v139</p>
+    <p class="sub">Your weight-loss tracker · v140</p>
     ${m !== 'forgot' ? `<div class="seg">
       <button data-act="authMode" data-v="login" class="${m === 'login' ? 'on' : ''}">Log in</button>
       <button data-act="authMode" data-v="create" class="${m === 'create' ? 'on' : ''}">Create account</button>
@@ -2510,19 +2510,34 @@ function quickCard(t) {
           <label class="btn">🖼️ Gallery<input type="file" accept="image/*" multiple class="food-check-input" aria-label="Choose 1 or 2 photos to check food"></label>
           <button class="btn" data-act="speakNow">🎤 Speak</button>
           <button class="btn" data-act="typeNow">⌨️ Type</button>
+        </div>
+      </div>
+      <div class="q-sec">
+        <div class="q-h"><b>🍽️ Foods</b></div>
+        <div class="photo-btns">
           <button class="btn" data-act="openFoodList">📋 Food list</button>
-          <button class="btn" data-act="openWheyQ">💪 Whey</button>
           <button class="btn" data-act="openEggQ">🥚 Egg</button>
           <button class="btn" data-act="openSproutQ">🌱 Sprouts</button>
           <button class="btn" data-act="openSnackQ" data-w="chicken">🍗 Chicken</button>
+          <button class="btn" data-act="openSnackQ" data-w="oatsdrink">🥣 Oats drink</button>
+        </div>
+      </div>
+      <div class="q-sec">
+        <div class="q-h"><b>💊 Nutrition</b></div>
+        <div class="photo-btns">
+          <button class="btn" data-act="openWheyQ">💪 Whey</button>
+          <button class="btn" data-act="openSnackQ" data-w="electro">💧 Electrolytes</button>
+        </div>
+      </div>
+      <div class="q-sec">
+        <div class="q-h"><b>🍎 Fruits &amp; Nuts</b></div>
+        <div class="photo-btns">
           <button class="btn" data-act="openSnackQ" data-w="guava">🌿 Guava</button>
           <button class="btn" data-act="openSnackQ" data-w="redbanana">🍌 Red banana</button>
           <button class="btn" data-act="openSnackQ" data-w="pumpkin">🎃 Pumpkin seeds</button>
           <button class="btn" data-act="openSnackQ" data-w="almond">🌰 Almonds</button>
           <button class="btn" data-act="openSnackQ" data-w="ellu">🟤 Sesame balls</button>
           <button class="btn" data-act="openSnackQ" data-w="fig">🟣 Dry fig</button>
-          <button class="btn" data-act="openSnackQ" data-w="electro">💧 Electrolytes</button>
-          <button class="btn" data-act="openSnackQ" data-w="oatsdrink">🥣 Oats drink</button>
         </div>
       </div>
       <div class="q-sec">
@@ -3105,7 +3120,7 @@ function viewProfile() {
       <button class="btn blue block" data-act="exportXlsx">⬇️ Export to Excel</button>
     </div>
     <button class="btn danger block" data-act="logout" style="margin-top:6px">Log out</button>
-    <p class="explain" style="text-align:center;margin-top:14px">Minimal Health Tracker v139 · estimates only, not medical advice</p>
+    <p class="explain" style="text-align:center;margin-top:14px">Minimal Health Tracker v140 · estimates only, not medical advice</p>
   </main>`;
 }
 
